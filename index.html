@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>🎂 Happy Birthday 🎂</title>
+  <style>
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      color: #fff;
+    }
+
+    img#avatar {
+      width: 240px;
+      border-radius: 50%;
+      box-shadow: 0 0 25px rgba(255,255,255,0.7);
+      margin-bottom: 25px;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 15px 35px;
+      border: none;
+      border-radius: 30px;
+      background-color: #ff4f6d;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    }
+
+    button:hover {
+      background-color: #ff2f55;
+    }
+
+    h1 {
+      font-size: 64px;
+      margin-top: 20px;
+      display: none;
+      text-shadow: 0 0 15px rgba(255,255,255,0.8);
+      color: red;
+    }
+
+    p {
+      font-size: 28px;
+      max-width: 90%;
+      margin-top: 15px;
+      display: none;
+    }
+
+    /* KHU ẢNH SINH NHẬT */
+    .gallery {
+      display: none;
+      margin-top: 30px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .gallery img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 20px;
+      border: 4px solid white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      transform: rotate(-3deg);
+    }
+
+    .gallery img:nth-child(2) {
+      transform: rotate(3deg);
+    }
+
+    .gallery img:nth-child(3) {
+      transform: rotate(-2deg);
+    }
+
+    /* TRANG TRÍ */
+    .decor {
+      font-size: 40px;
+      margin-top: 15px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ảnh chính -->
+  <img id="avatar" src="friend.jpg" alt="Ảnh bạn">
+
+  <!-- Nút mở quà -->
+  <button id="openBtn" onclick="openGift()">🎁 Mở quà T3 của Vĩnh Thành ở đây 🎁</button>
+
+  <!-- Nội dung sinh nhật -->
+  <h1 id="title">🎉 HAPPY BIRTHDAY 🎉</h1>
+  <p id="msg">
+    Chúc Zii Zii tuổi mới luôn vui vẻ, mạnh khỏe, xinh đẹp, gặp nhiều may mắn và lúc nào cũng cười thật tươi nhe 💖
+  </p>
+
+  <!-- TRANG TRÍ -->
+  <div id="decor" class="decor">🎂 🎈 🎉 🎁 💖</div>
+
+  <!-- ẢNH PHỤ -->
+  <div id="gallery" class="gallery">
+    <img src="img1.jpg">
+    <img src="img2.jpg">
+    <img src="img3.jpg">
+    <img src="img4.jpg">
+  </div>
+
+  <audio id="music" src="happybirthday.mp3"></audio>
+
+  <script>
+    function openGift() {
+      document.getElementById("openBtn").style.display = "none";
+      document.getElementById("title").style.display = "block";
+      document.getElementById("msg").style.display = "block";
+      document.getElementById("decor").style.display = "block";
+      document.getElementById("gallery").style.display = "flex";
+      document.getElementById("music").play();
+    }
+  </script>
+
+</body>
+</html>
